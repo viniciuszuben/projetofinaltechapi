@@ -255,13 +255,21 @@ button {
 }
 
 .rectangle {
-    width: 70%;
+    width: 80%;
     background: var(--corPrin);
     border-radius: 1.8vh;
     padding: 4vh 4.5vh;
     box-shadow: 0 0.8vh 2vh rgba(0, 0, 0, 0.2);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     border: 0.1vh solid rgba(255, 255, 255, 0.1);
+    
+}
+
+.funcionamento {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4vh 0;
 }
 
 
