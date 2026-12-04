@@ -450,12 +450,6 @@ button {
 /* ==========================================================
    Home (index.html)
    ========================================================== */
-<<<<<<< HEAD
-=======
-.hero {
-  padding: 0;
-}
->>>>>>> fcbe2c5c9044da943222ba592ea941eacdf74599
 
 .hero-grid {
   display: grid;
@@ -464,13 +458,15 @@ button {
   align-items: center;
 
   background:
-    linear-gradient(to right, black 15%, transparent 100%),
-    url("../img/pokemoncertoreddit.png");
+  linear-gradient(to right, black 15%, transparent 100%),
+  url("../img/pokemoncertoreddit.png");
+
+
   background-size: cover;
   background-position: center;
   height: 600px;
 
-  padding-inline: 8%;   /* afasta o texto das bordas, a imagem continua inteira */
+  
 }
 
 #pokebola {
