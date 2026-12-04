@@ -722,3 +722,44 @@ code {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- Tecnologias ---------- */
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.tech-card {
+  background-color: rgb(15, 18, 38);
+  border: 1px solid rgba(255, 255, 255, .1);
+  border-radius: var(--raio);
+  padding: 28px 22px;
+  text-align: center;
+  box-shadow: var(--sombra);
+  transition: transform .2s, border-color .2s;
+}
+
+.tech-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--destaque);
+}
+
+
+.tech-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+.tech-card p {
+  color: var(--texto-suave);
+  font-size: .95rem;
+}
+
+@media (max-width: 992px) {
+  .tech-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .tech-grid { grid-template-columns: 1fr; }
+}
