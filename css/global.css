@@ -458,15 +458,13 @@ button {
   align-items: center;
 
   background:
-  linear-gradient(to right, black 15%, transparent 100%),
-  url("../img/pokemoncertoreddit.png");
-
-
+    linear-gradient(to right, black 15%, transparent 100%),
+    url("../img/pokemoncertoreddit.png");
   background-size: cover;
   background-position: center;
   height: 600px;
 
-  
+  padding-inline: 8%;   /* afasta só o texto; a imagem de fundo continua inteira */
 }
 
 #pokebola {
