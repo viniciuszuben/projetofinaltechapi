@@ -443,7 +443,7 @@ button {
    Home (index.html)
    ========================================================== */
 .hero {
-  /* padding: 72px 0 48px; */
+  padding: 0;
 }
 
 .hero-grid {
@@ -453,15 +453,13 @@ button {
   align-items: center;
 
   background:
-  linear-gradient(to right, black 15%, transparent 100%),
-  url("../img/pokemoncertoreddit.png");
-
-
+    linear-gradient(to right, black 15%, transparent 100%),
+    url("../img/pokemoncertoreddit.png");
   background-size: cover;
   background-position: center;
   height: 600px;
 
-  
+  padding-inline: 8%;   /* afasta o texto das bordas, a imagem continua inteira */
 }
 
 #pokebola {
